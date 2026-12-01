@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for web-tool-gblsmq on 2026-12-01T05:30:32Z
+# fly.toml app configuration file generated for web-tool-0ygilg on 2026-12-01T06:24:31Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'web-tool-gblsmq'
-primary_region = 'sjc'
+app = 'web-tool-0ygilg'
+primary_region = 'sin'
 
 [build]
 [http_service]
