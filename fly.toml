@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for web-tool-o-slua on 2026-12-01T05:03:32Z
+# fly.toml app configuration file generated for web-tool-gblsmq on 2026-12-01T05:30:32Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'web-tool-o-slua'
-primary_region = 'nrt'
+app = 'web-tool-gblsmq'
+primary_region = 'sjc'
 
 [build]
 [http_service]
