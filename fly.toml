@@ -1,16 +1,17 @@
-# fly.toml app configuration file generated for web-tool-o-slua on 2026-12-01T05:03:32Z
+# fly.toml app configuration file generated for web-tool-o-slua on 2026-12-01T05:36:50Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
 app = 'web-tool-o-slua'
-primary_region = 'nrt'
+primary_region = 'sjc'
 
 [build]
+
 [http_service]
   internal_port = 8080
   force_https = true
-  auto_stop_machines = 'stop'
+  auto_stop_machines = true
   auto_start_machines = true
   min_machines_running = 0
   processes = ['app']
